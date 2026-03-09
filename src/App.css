@@ -1,0 +1,151 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+}
+
+.container{
+padding:40px;
+text-align:center;
+color:white;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.cartIcon{
+background:white;
+color:black;
+padding:10px 15px;
+border-radius:20px;
+font-weight:bold;
+}
+
+.cartIcon span{
+background:red;
+color:white;
+padding:3px 8px;
+border-radius:50%;
+margin-left:5px;
+}
+
+.searchBox{
+padding:12px;
+width:300px;
+border:none;
+border-radius:25px;
+margin:20px 0;
+outline:none;
+}
+
+.sectionTitle{
+margin:20px 0;
+}
+
+.productContainer{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+}
+
+.card{
+background:white;
+color:black;
+width:220px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:150px;
+height:150px;
+object-fit:contain;
+}
+
+.price{
+font-size:18px;
+font-weight:bold;
+margin:10px 0;
+}
+
+.addBtn{
+background:#667eea;
+border:none;
+color:white;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.addBtn:hover{
+background:#4c5bd4;
+}
+
+.cartSummary{
+background:white;
+color:black;
+width:450px;
+margin:50px auto;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.cartItem{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin:10px 0;
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+.qtyBox button{
+background:#667eea;
+border:none;
+color:white;
+padding:5px 10px;
+margin:0 5px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.removeBtn{
+background:red;
+border:none;
+color:white;
+padding:5px 8px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.clearBtn{
+margin-top:20px;
+background:#ff4444;
+border:none;
+color:white;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.clearBtn:hover{
+background:#cc0000;
+}
